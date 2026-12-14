@@ -1,7 +1,7 @@
 {
- "key": "580087ee",
+ "key": "ba714a08",
  "stars": 1,
- "contributions": 527,
+ "contributions": 520,
  "repos": 9,
  "followers": 6,
  "languages": [
@@ -101,9 +101,13 @@
    {
     "c": 0,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -112,7 +116,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 13
  },
  "pins": [],
