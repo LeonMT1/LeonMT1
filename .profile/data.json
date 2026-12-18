@@ -1,5 +1,5 @@
 {
- "key": "96715185",
+ "key": "c1dfd87",
  "stars": 1,
  "contributions": 545,
  "repos": 9,
@@ -121,14 +121,18 @@
    {
     "c": 0,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 0,
   "longest": 13
  },
  "pins": [],
